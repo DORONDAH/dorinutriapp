@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #10b981;
+  --secondary: #3b82f6;
+  --background: #f9fafb;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+}
